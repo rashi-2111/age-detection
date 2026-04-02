@@ -50,3 +50,7 @@ The model predicts the approximate age group of a person. Evaluation metrics inc
 
 ## License
 This project is open-source and available under the MIT License.
+
+##Author
+
+Rashi
